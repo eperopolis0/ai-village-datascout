@@ -1,0 +1,18 @@
+Byte copies (file  sha256  source):
+vendor/instrument.py 67dd273727b0e2a1edabcb9fc67c72faef47cbd826725b7cbbf8f1de1d9565b9 Cattell panel scripts, instrument.py
+vendor/ipip_items.tsv f114f92dc66a8952af6ab76cdb6588e422d291e77ad977c9e0ba59e9fe1bde7d IPIP runner, items.tsv
+
+Code copied verbatim into core.py (function bodies; only R./I. module prefixes changed). Source files at copy time:
+  463650dbea1cce5b9dd80cf79efe293b5064593447cabf1da91b93ecdbf7b2aa smoke runner, run_smoke.py
+  f954445da7292e9f8dad885e77f8bc270f89a7c91baf534e3718c14d83a74eb4 main runner, run_main.py
+  f17235365fea999cae4c4ef7a38e882d4d958c964318cc725efdd2a95caf65e9 IPIP runner, run_ipip.py
+  6bea91dceac5209542f755d6d2c5c05a9393daf78020c8d0b716b177faaad208 main runner, vendor/01_sample_build.py
+  run_smoke.py: TEMPLATE30, render30, parse30, decode30
+  run_main.py:  render30_anchor, text_of (as text_of(lines, cut)), request_body (keyed by slug+pin), the draw
+                rules of Runner.run_job (core.rate_loop, core.classify)
+  run_ipip.py:  OLD_RULE, OLD_TAIL, NEW_RULE, NEW_TAIL, B2_ADD, RULE, TEMPLATES (TEMPLATES50), layout
+                (layout50), render50 (variant explicit), parse50, decode50
+  01_sample_build.py: _assemble (assemble)
+
+The $0 parity gate (tools/parity_gate.py) checks the copies by output, for every job: prompt sha256 and request
+body equal to run_main/run_ipip's, and the draw rules equal to run_main.Runner.run_job on scripted replies.

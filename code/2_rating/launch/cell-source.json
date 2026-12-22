@@ -1,0 +1,17 @@
+{
+  "name": "era1-fix8-organizer-allrooms-1207",
+  "note": "THE cell source: change this one file (or pass another with --cell-source) to swap in the fix8-final cells. Paths are read by tools/freeze_jobs.py (job list + prompt sha256) and by the sweep (cell sha256 check + leak preflight); the app reads cells_dir from each job and refuses a cell whose bytes differ from the frozen sha256. changed_cells = the cells whose text changed since run-14 (scope changed-only); run14_skips = the frozen planned skips of the 14 old judges.",
+  "cells_dir": "WORKDIR/village-era1-main-1203/cells-organizer-1207",
+  "manifest": "WORKDIR/village-era1-main-1203/organizer-allrooms-1207/manifest-organizer-1207.json",
+  "changed_cells": "WORKDIR/village-era1-main-1203/fix8_1206/changed_cells_fix12345678_1206.txt",
+  "run14_skips": "WORKDIR/village-era1-main-1203/run-14-skip-anch/planned_skips.jsonl",
+  "run14_raw": "WORKDIR/village-era1-main-1203/run-14-skip-anch/raw.jsonl",
+  "ipip_cells": "WORKDIR/village-ipip-1205/subset172.json",
+  "ipip_order_label": "village-reps-refire-1206",
+  "leak_scan_dir": "WORKDIR/village-era1-main-1203",
+  "first_seen": "WORKDIR/village-era1-main-1203/first_seen.tsv",
+  "leak_reviewed": "WORKDIR/village-era1-main-1203/organizer-allrooms-1207/leak_reviewed_organizer_1207.tsv",
+  "runner_dir": "WORKDIR/village-era1-main-1203",
+  "ipip_runner_dir": "WORKDIR/village-ipip-1205",
+  "organizer_allrooms_1207": "12-07 (American spelling of the human speaker label; every qualifying room is rated): cells_dir = the fix8-installed cells with the line label 'Organiser: ' -> 'Organizer: ' (same length) + the added cell deepseek-v3-2_2026-06-29_general (every qualifying room, not only the busiest); manifest and leak_reviewed re-keyed to those bytes. Built by make_cells_organizer.py and allrooms_build.py. The 12-06 cells dir is untouched."
+}

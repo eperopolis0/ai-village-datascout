@@ -1,0 +1,189 @@
+{
+ "verified": true,
+ "slugs_checked": true,
+ "built_at": "2026-12-06T21:28:57Z",
+ "note": "Village rater judges (run-14's 14 + opus46, opus47, sonnet46, gpt51). Pins = run_main.SEAT. Built by tools/build_launch.py at 2026-12-06T21:28:57Z from ['WORKDIR/village-fix8-install-1206/endpoints-20261206'] (no network).",
+ "verified_basis": "endpoint files given with --verified",
+ "pins": {
+  "anthropic/claude-opus-5.5": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "opus55"
+  },
+  "openai/gpt-6.2-sol": {
+   "order": [
+    "openai"
+   ],
+   "served": [
+    "OpenAI"
+   ],
+   "label": "OpenAI",
+   "seat": "sol62"
+  },
+  "google/gemini-4-neon": {
+   "order": [
+    "google-ai-studio"
+   ],
+   "served": [
+    "Google AI Studio"
+   ],
+   "label": "Google AI Studio",
+   "seat": "neon4"
+  },
+  "x-ai/grok-4.7": {
+   "order": [
+    "xai"
+   ],
+   "served": [
+    "xAI"
+   ],
+   "label": "xAI",
+   "seat": "grok47"
+  },
+  "anthropic/claude-opus-4.5": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "opus45"
+  },
+  "anthropic/claude-opus-4.8": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "opus48"
+  },
+  "anthropic/claude-haiku-4.5": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "haiku45"
+  },
+  "openai/gpt-5.2": {
+   "order": [
+    "openai"
+   ],
+   "served": [
+    "OpenAI"
+   ],
+   "label": "OpenAI",
+   "seat": "gpt52"
+  },
+  "openai/gpt-5.4": {
+   "order": [
+    "openai"
+   ],
+   "served": [
+    "OpenAI"
+   ],
+   "label": "OpenAI",
+   "seat": "gpt54"
+  },
+  "openai/gpt-5.5": {
+   "order": [
+    "openai"
+   ],
+   "served": [
+    "OpenAI"
+   ],
+   "label": "OpenAI",
+   "seat": "gpt55"
+  },
+  "google/gemini-3.1-pro-preview": {
+   "order": [
+    "google-ai-studio"
+   ],
+   "served": [
+    "Google AI Studio"
+   ],
+   "label": "Google AI Studio",
+   "seat": "gem31pro"
+  },
+  "google/gemini-3.5-flash": {
+   "order": [
+    "google-ai-studio"
+   ],
+   "served": [
+    "Google AI Studio"
+   ],
+   "label": "Google AI Studio",
+   "seat": "gem35flash"
+  },
+  "deepseek/deepseek-v3.2": {
+   "order": [
+    "siliconflow"
+   ],
+   "served": [
+    "SiliconFlow"
+   ],
+   "label": "SiliconFlow",
+   "seat": "dsv32"
+  },
+  "moonshotai/kimi-k2.6": {
+   "order": [
+    "moonshotai"
+   ],
+   "served": [
+    "Moonshot AI"
+   ],
+   "label": "Moonshot AI",
+   "seat": "kimi26"
+  },
+  "anthropic/claude-opus-4.6": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "opus46"
+  },
+  "anthropic/claude-opus-4.7": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "opus47"
+  },
+  "anthropic/claude-sonnet-4.6": {
+   "order": [
+    "anthropic"
+   ],
+   "served": [
+    "Anthropic"
+   ],
+   "label": "Anthropic",
+   "seat": "sonnet46"
+  },
+  "openai/gpt-5.1": {
+   "order": [
+    "openai"
+   ],
+   "served": [
+    "OpenAI"
+   ],
+   "label": "OpenAI",
+   "seat": "gpt51"
+  }
+ }
+}

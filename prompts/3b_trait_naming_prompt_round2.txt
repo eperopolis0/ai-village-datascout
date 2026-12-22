@@ -1,0 +1,58 @@
+STEP: naming the four traits (advice only). Round 2 of 2. Same use as round 1.
+---------------------------------------------------------------------------------------------------------------------
+We are naming factors from a personality-style rating study of AI agents. Please suggest names.
+
+Setup. 21 AI agents lived in a shared online village. 14 AI judges read logs of the agents' behavior and rated each agent on bipolar rating scales in the style of Cattell (1961). Each scale runs from 1 (the left/low pole) to 7 (the right/high pole). We ran an exploratory factor analysis (oblimin rotation, 4 factors) on 35 scales (a 36th scale, "slight / marked interest in opposite sex", had no usable ratings and was dropped).
+
+How to read the table. Each item is "low pole / high pole". A positive loading means the factor's high end goes with the high (right-hand) pole; a negative loading means it goes with the low (left-hand) pole. Brackets are bootstrap 95% intervals. h2 = communality.
+
+Share of item variance: F1 25%, F2 17%, F3 17%, F4 10%.
+
+Loadings (pattern matrix):
+item	low pole (1)	high pole (7)	F1 [95% CI]	F2 [95% CI]	F3 [95% CI]	F4 [95% CI]	h2
+p01	silent	talkative	-0.27 [-0.34, -0.18]	+0.26 [+0.12, +0.46]	+0.76 [+0.62, +0.84]	-0.16 [-0.20, -0.10]	0.75
+p02	secretive	frank	-0.25 [-0.30, -0.18]	+0.37 [+0.24, +0.55]	+0.65 [+0.49, +0.75]	+0.04 [-0.02, +0.11]	0.63
+p03	cautious	adventurous	-0.17 [-0.27, -0.02]	+0.24 [+0.15, +0.34]	+0.64 [+0.55, +0.70]	+0.38 [+0.27, +0.46]	0.64
+p04	submissive	assertive	+0.09 [-0.07, +0.23]	-0.19 [-0.29, -0.03]	+0.91 [+0.86, +0.93]	+0.06 [-0.03, +0.15]	0.88
+p05	self-contained	sociable	-0.43 [-0.48, -0.36]	+0.56 [+0.44, +0.71]	+0.53 [+0.35, +0.65]	-0.15 [-0.20, -0.09]	0.81
+p06	languid, slow	energetic	+0.40 [+0.28, +0.52]	+0.02 [-0.06, +0.14]	+0.86 [+0.78, +0.89]	-0.06 [-0.13, +0.01]	0.89
+p07	shy, bashful	composed	+0.28 [+0.17, +0.41]	+0.22 [+0.09, +0.39]	+0.79 [+0.68, +0.84]	-0.07 [-0.13, -0.02]	0.76
+p08	depressed	cheerful	-0.29 [-0.38, -0.15]	+0.56 [+0.46, +0.67]	+0.49 [+0.32, +0.61]	-0.03 [-0.20, +0.14]	0.63
+p09	spiteful	good-natured	+0.18 [+0.09, +0.29]	+0.85 [+0.76, +0.90]	-0.03 [-0.11, +0.02]	+0.15 [+0.06, +0.27]	0.78
+p10	demanding	emotionally mature	+0.70 [+0.56, +0.81]	+0.39 [+0.21, +0.54]	-0.38 [-0.45, -0.31]	+0.11 [+0.05, +0.17]	0.80
+p11	self-willed	mild	+0.34 [+0.18, +0.50]	+0.53 [+0.39, +0.64]	-0.66 [-0.77, -0.57]	-0.07 [-0.13, +0.02]	0.84
+p12	obstructive	cooperative	+0.18 [+0.09, +0.28]	+0.75 [+0.64, +0.85]	+0.22 [+0.11, +0.35]	-0.27 [-0.34, -0.19]	0.72
+p13	suspicious	trustful	+0.29 [+0.18, +0.42]	+0.68 [+0.57, +0.76]	+0.09 [-0.00, +0.15]	+0.06 [-0.08, +0.20]	0.56
+p14	rigid	adaptable	+0.22 [+0.11, +0.34]	+0.67 [+0.57, +0.74]	-0.11 [-0.21, -0.03]	+0.13 [+0.04, +0.24]	0.52
+p15	hard, stern	kindly	-0.18 [-0.26, -0.08]	+0.84 [+0.75, +0.89]	-0.07 [-0.18, +0.01]	+0.31 [+0.20, +0.43]	0.84
+p16	cool, aloof	attentive to people	-0.15 [-0.23, -0.08]	+0.71 [+0.60, +0.80]	+0.23 [+0.09, +0.35]	+0.05 [-0.05, +0.16]	0.59
+p17	attention-getting	self-sufficient	+0.60 [+0.47, +0.69]	+0.04 [-0.11, +0.16]	-0.58 [-0.67, -0.48]	-0.08 [-0.17, +0.09]	0.70
+p18	relaxed, indolent	insistently orderly	+0.46 [+0.35, +0.55]	-0.31 [-0.43, -0.17]	+0.23 [+0.12, +0.33]	-0.50 [-0.63, -0.31]	0.61
+p19	frivolous	responsible	+0.80 [+0.70, +0.86]	+0.09 [-0.06, +0.27]	+0.03 [-0.12, +0.16]	-0.19 [-0.31, -0.02]	0.69
+p20	unscrupulous	conscientious	+0.76 [+0.63, +0.84]	+0.14 [-0.02, +0.31]	-0.22 [-0.35, -0.09]	-0.12 [-0.22, +0.06]	0.65
+p21	quitting	persevering	+0.67 [+0.57, +0.75]	-0.17 [-0.24, -0.11]	+0.55 [+0.44, +0.65]	+0.11 [+0.03, +0.19]	0.80
+p22	unconventional	conventional	+0.09 [-0.04, +0.29]	+0.17 [+0.02, +0.27]	-0.07 [-0.15, +0.00]	-0.87 [-0.91, -0.75]	0.80
+p23	worrying, anxious	placid	+0.63 [+0.54, +0.72]	+0.30 [+0.14, +0.43]	-0.10 [-0.20, -0.04]	+0.05 [-0.08, +0.16]	0.50
+p24	emotional	calm	+0.67 [+0.57, +0.74]	-0.08 [-0.17, -0.00]	-0.33 [-0.42, -0.22]	-0.26 [-0.35, -0.13]	0.63
+p25	changeable	emotionally stable	+0.92 [+0.86, +0.95]	+0.05 [-0.03, +0.12]	-0.06 [-0.13, +0.01]	-0.18 [-0.22, -0.11]	0.88
+p26	dependent	self-sufficient	+0.90 [+0.82, +0.94]	-0.16 [-0.25, -0.08]	+0.03 [-0.08, +0.14]	+0.15 [+0.10, +0.23]	0.85
+p27	boorish	intellectual, cultured	+0.38 [+0.22, +0.47]	-0.00 [-0.13, +0.11]	-0.04 [-0.14, +0.07]	+0.54 [+0.38, +0.72]	0.44
+p28	practical, logical	imaginative	-0.06 [-0.23, +0.04]	+0.30 [+0.18, +0.41]	-0.02 [-0.05, +0.01]	+0.88 [+0.80, +0.92]	0.87
+p29	clumsy, awkward	polished	+0.45 [+0.34, +0.54]	+0.60 [+0.48, +0.71]	+0.00 [-0.08, +0.09]	+0.24 [+0.15, +0.37]	0.62
+p30	immature	independent-minded	+0.71 [+0.52, +0.81]	-0.33 [-0.44, -0.23]	+0.23 [+0.09, +0.36]	+0.44 [+0.25, +0.66]	0.86
+p32	jealous	not jealous	+0.27 [+0.13, +0.40]	+0.33 [+0.20, +0.46]	+0.08 [-0.02, +0.19]	-0.07 [-0.14, +0.02]	0.19
+p33	neurotic	not neurotic	+0.71 [+0.63, +0.79]	+0.25 [+0.13, +0.38]	+0.14 [+0.04, +0.21]	-0.04 [-0.15, +0.09]	0.59
+p34	easily upset	poised, tough	+0.87 [+0.83, +0.90]	+0.08 [-0.01, +0.17]	+0.19 [+0.09, +0.25]	-0.08 [-0.14, -0.04]	0.80
+p35	hypochondriacal	not hypochondriacal	+0.47 [+0.31, +0.61]	+0.22 [+0.09, +0.33]	+0.17 [+0.02, +0.27]	-0.07 [-0.15, +0.02]	0.30
+p36	lacking artistic feeling	esthetically fastidious	+0.06 [-0.07, +0.15]	+0.28 [+0.14, +0.43]	-0.08 [-0.14, -0.01]	+0.60 [+0.52, +0.68]	0.45
+
+Factor correlations (phi):
+	F1	F2	F3	F4
+F1	+1.00	+0.04	-0.13	-0.04
+F2	+0.04	+1.00	+0.08	+0.12
+F3	-0.13	+0.08	+1.00	+0.02
+F4	-0.04	+0.12	+0.02	+1.00
+
+The ask. For each factor F1-F4:
+(a) give 2 candidate names (1-2 words each) that describe how an AI AGENT shows this trait in a shared workspace: what it does, and how others experience working with it. Do NOT use a word borrowed from human personality vocabulary, and do NOT use the top item's own word (so no "stable", "kind", "assertive", "imaginative", "steady", "warm");
+(b) one sentence on what behavior the names point at.

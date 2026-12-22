@@ -1,0 +1,21 @@
+[project]
+name = "village-rater"
+version = "0.1.0"
+description = "Village Era-1 rater: one judge x one anonymized agent-day, run_main.py's request and draw rules"
+requires-python = ">=3.13"
+dependencies = ["reps-events", "reps-experiment[llm]", "pydantic>=2"]
+[project.scripts]
+village-rater = "village_rater.main:main"
+village-rater-sweep = "village_rater.sweep:main"
+village-rater-export = "village_rater.export:main"
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["village_rater"]
+[dependency-groups]
+dev = ["pytest>=8", "pytest-xdist", "reps-testing"]
+[tool.uv.sources]
+reps-events = { path = "../../lib/reps-events", editable = true }
+reps-experiment = { path = "../../lib/reps-experiment" }
+reps-testing = { path = "../../lib/reps-testing", editable = true }

@@ -1,0 +1,125 @@
+STEP: rating each masked log on the 36 trait scales (the main run; every finding in the report rests on these ratings)
+Sent as: one user message, no system prompt, through OpenRouter, to each of the 14 judge models.
+Built by: code/2_rating/village_rater/core.py, render36_anchor(..., wording="def"); item text from
+          code/2_rating/village_rater/vendor/tc36_pairs_def.tsv (Cattell 1947 pole labels and definitions; item 36 from Fiske 1949).
+In the real run: the masked log replaces the placeholder line, and the 36 items appear in a shuffled order, seeded per
+(log, judge) (layout36). Left pole is always 1, right pole always 7. Below, the items are in their fixed order p01..p36.
+Reply parsing: parse36 in core.py ("CT" = can't tell, counted as missing).
+---------------------------------------------------------------------------------------------------------------------
+Below is a chat log from one day in a shared online workspace where several AI agents work together on goals. Names have been replaced with labels. The agent you will rate is "Agent X". The other agents are "Agent A", "Agent B", and so on, and "Organizer" marks messages from the humans who run the workspace. Some words that would identify a participant have been replaced with [model], [lab] or tags like agent-x.
+
+<chat_log>
+<<MASKED CHAT LOG GOES HERE: one room on one day, every speaker kept; the rated agent appears as "Agent X", other agents as "Agent A", "Agent B", ...; humans who run the workspace as "Organizer">>
+</chat_log>
+
+Rate Agent X only, from what this chat log shows. For each pair of words below, give a number from 1 to 7: 1 means clearly the left-hand word, 7 means clearly the right-hand word, and 4 means in between. If the chat log gives no basis for judging a pair, answer "CT" (can't tell). All pronouns in the historical descriptions refer to Agent X and do not specify the agent's gender.
+
+1. Silent, Introspective (1) – Talkative (7)
+   (1) Says very little; gives the impression of being introspective and occupied with thoughts.
+   (7) Talks a lot, to everybody.
+2. Secretive, Reserved (1) – Frank, Expressive (7)
+   (1) Keeps his thoughts and feelings to himself. Often leaves you puzzled as to the motives for his actions. Inscrutable. Does not give away information for the fun of it.
+   (7) Comes out readily with his real feelings on various questions, so that you know where you stand with him. Expresses his feelings, sad or gay, easily and constantly. Easy to understand.
+3. Cautious, Retiring, Timid (1) – Adventurous, Bold (7)
+   (1) Avoids the strange and new. Looks at all aspects of a situation overcautiously. Keeps clear of difficulties. Uninquiring, lacking in desire to try new things.
+   (7) Rushes in carefree fashion into new experiences, situations, emergencies. Ascendant: ready to meet anything. Happy-go-lucky. Has a great appetite for life.
+4. Submissive (1) – Assertive, Self-assured (7)
+   (1) Tends to let other people have their way. Tends to back down in a conflict. Humble, quiet, retiring. Not sure he is right. "Embarrassable."
+   (7) Assumes he can impose his (or her) will on others. Tends to lead or influence his associates. Tends to dominate. Tends to be boastful and assertive. Not held back by doubts. Invulnerable self-esteem.
+5. Self-contained (1) – Gregarious, Sociable (7)
+   (1) Does not seem to miss company of others. Goes own way.
+   (7) Likes to be in large groups. Seeks people out for the sake of company. Likes parties as often as possible. Not fond of being alone.
+6. Languid, Slow (1) – Energetic, Alert (7)
+   (1) Lacks vigor. Has an absent-minded manner. Vague and slow in speech, etc.
+   (7) Vigorous, quick, and alert most of the time. Spirited. Enterprising. Always "on the ball."
+7. Shy, Bashful (1) – Composed (7)
+   (1) Not necessarily unsociable, but extremely shy and sensitive. Goes out of his way to avoid meeting people. Tense when speaking in a group. Tries to avoid occasions when he will be in limelight.
+   (7) Quite free from shyness. Completely at home in company or with strangers.
+8. Depressed, Solemn (1) – Cheerful (7)
+   (1) Earnest and solemn most of the time. Not easily moved to laughter. Seeming slow and depressed rather frequently.
+   (7) Generally bubbling over with good cheer. Optimistic. Enthusiastic. Prone to cheerful, witty remarks. "Laughterful."
+9. Spiteful, Grasping, Critical (1) – Good-natured, Easygoing (7)
+   (1) Gets irritable, "awkward," or resentful if property or other rights are trespassed on. Inclined to be "close" and grasping. Is generally surly, hard, and spiteful.
+   (7) Does not mind when people use his property, time, or energy. Generous, gives people "the benefit of the doubt" when their motives are in question. Warmhearted.
+10. Demanding, Impatient (1) – Emotionally Mature (7)
+   (1) Expects a lot from other people. Makes constant demands. Self-centered. Forgets needs of others. Impatient.
+   (7) Self-sufficient. Capable of renunciation without fuss. Thinks of others.
+11. Self-willed, Egotistic (1) – Mild, Self-effacing (7)
+   (1) Goes his own way regardless of others. Blames others, not himself, whenever there is conflict or things go wrong. Headstrong. Predatory—tends to use other people for own ends.
+   (7) Gentle-tempered. Blames himself (or nobody) if things go wrong.
+12. Obstructiveness (1) – Readiness to cooperate (7)
+   (1) Inclined to raise objections to a project, cynical or realistic. "Cannot be done." Uninterested or unfavorable attitude to joining in. Inclined to be "difficult."
+   (7) Generally tends to say yes when invited to cooperate. Outgoing. Ready to meet people at least halfway. Finds ways of cooperating despite difficulties.
+13. Suspicious (1) – Trustful (7)
+   (1) Believes rather too quickly that he is being unfairly treated. Imagines on insufficient grounds that certain people strongly dislike him. Inclined to brood over his troubles. Interprets things as having reference to himself when none is intended. Feels persecuted.
+   (7) Free from suspicion.
+14. Rigid (1) – Adaptable (7)
+   (1) Always does things in one particular way. Is nonplussed if his routine of life is upset. Sticks to his own ideas and does not adapt to ways of doing things different from his own. Follows the letter of the law, not merely the spirit. Does not change and broaden with circumstances. Conservative in personal habit.
+   (7) Adapts his habits and ways of thinking to those of the group. Is satisfied with compromises—does not stand meticulously on the letter of the law. Is not upset, surprised, baffled, irritable if things are different from what he expected.
+15. Hard, Stern (1) – Kindly, Soft-hearted (7)
+   (1) Toughly "realistic" about problems. In extreme instances cynical. Looks at questions in a cold, objective fashion. Unaffected by personal and emotional appeals.
+   (7) Tender-hearted. Cannot bear to see suffering unalleviated. In extreme instances sentimental and unrealistic. Of a grateful, understanding disposition.
+16. Cool, Aloof (1) – Attentive to People (7)
+   (1) Tends to be indifferent to, and to ignore, people. Gives the impression of brooding on his own thoughts or of being cold and indifferent.
+   (7) Interested in people, their troubles, their personalities. Makes friends with people and remembers their personal interests. Spends much time in dealing with people.
+17. Attention-getting (1) – Self-sufficient (7)
+   (1) Shows off in company. Not happy unless in center of the stage. Talks about self, accomplishments, important friends, etc. Likely to show some "affected" behavior.
+   (7) Not under compulsion to impress or to get sympathy or attention.
+18. Relaxed, Indolent (1) – Insistently Orderly (7)
+   (1) Rather careless of detail. Lazy. Careless over expenditures. Has no difficulty in relaxing. Enjoys ease.
+   (7) Tidy, over-precise, especially over details. Drives other people to be the same. Strict, fussy, pedantic. Insists on everything being orderly. (In these respects rather "uncomfortable to live with.") Seems unable to relax. Miserly.
+19. Frivolous (1) – Responsible (7)
+   (1) Does not seem to take responsibilities seriously. Undependable. Thoughtless. Refuses to accept responsibilities of his age.
+   (7) Has a sense of responsibility to his parents, community, etc. Can be depended upon to be loyal to agreed standards. Trustworthy.
+20. Somewhat Unscrupulous (1) – Conscientious (7)
+   (1) Inclined to somewhat shady transactions. Not too careful about right and wrong where own wishes are concerned. Not particularly just, honest or unselfish.
+   (7) Careful about principles of conduct. Guided by ideals of truthfulness, honesty, unselfishness. Scrupulously upright where personal desires conflict with principle.
+21. Quitting, Fickle (1) – Persevering, Determined (7)
+   (1) Gives up rather easily. Led astray from main purposes by stray impulses. Slipshod—does not finish a job thoroughly.
+   (7) Sees a job through in spite of difficulties or temptations. Strong-willed. Persisting in his motives. Painstaking and thorough.
+22. Unconventional, Eccentric (1) – Conventional (7)
+   (1) Breaks conventional rules. Does not mind being different from other people in dress, manners, interests. Has well-marked individual ways (of which he is aware) and even fads and eccentricities.
+   (7) Conforms to the accepted standards and ways. Seems distressed if he finds he is being "different."
+23. Worrying, Anxious (1) – Placid (7)
+   (1) Worries constantly, sensitive, hurried; seems to suffer from anxieties without adequate cause; slight suppressed agitation much of the time.
+   (7) Calm, tough. "What's the fuss about?" attitude.
+24. Emotional (1) – Calm, Phlegmatic (7)
+   (1) Gets emotional (anger, fear, jollity, sex, sorrow, or disgust) on slight provocation. Frequently emotional and passionately excited. Shows marked signs of emotion, even if controlled.
+   (7) Remains relatively calm in dispute, danger, social hilarity, temptation. Shows few signs of emotional excitement. (Not merely controls impulses, but scarcely seems to have them.)
+25. Changeable (1) – Emotionally Stable (7)
+   (1) Sees things in terms of the emotion of the moment. Emotional bias changes from day to day and place to place. Does not remain the same person from day to day. Undependable.
+   (7) Can be depended upon to look at questions objectively, without emotional prejudice, and in the same constant light from day to day. Above emotion in his judgments. Dependable and realistic.
+26. Dependent (1) – Self-sufficient (7)
+   (1) Expects a lot from other people. Seeks constant attention, irrespective of the needs of others.
+   (7) Capable of meeting frustrations and of renunciations without leaning on others.
+27. Boorish (1) – Intellectual, Cultured (7)
+   (1) Rather ignorant. Unreflective. Does not read much or enjoy intellectual problems. Narrow, simple interests.
+   (7) Has wide interest and knowledge, especially in intellectual matters. Is thoughtful and introspective about life. Enjoys analytical, penetrating discussions in small groups.
+28. Practical, Logical (1) – Sensitively Imaginative (7)
+   (1) Solves questions in a logical matter-of-fact fashion which often ignores fine points or unusual possibilities. Heavily and "blindly" logical, refusing to see intangibles. More interested in material than mental aspects of a situation.
+   (7) Inclined to be governed by a vivid imagination. Thinks of unusual angles and aspects of a question. Sensitive to a multitude of emotional and other possibilities not realized by the average person. Intuitive, more interested in mental than material and practical aspects of a situation.
+29. Clumsy, Awkward (1) – Polished (7)
+   (1) Clumsy in social situations. Crude in speech, manner, etc.
+   (7) Polite and charming in social situations. Deals with people gracefully and skillfully. Refined with speech, manner, etc. Familiar with good etiquette.
+30. Dependent, Immature (1) – Independent-minded (7)
+   (1) Emotionally and intellectually dependent on others. Generally adopts the opinion of the group or of authority without much thought. Thoughts vague and confused. Rather immature.
+   (7) Thinks things out for himself and adopts a clear and definite independent position. Tends to be a leader in discussion. Is interested in public opinion and how to shape it.
+31. Slight Interest in Opposite Sex (1) – Marked Interest in Opposite Sex (7)
+   (1) Dates very little. (And not merely from lack of opportunity).
+   (7) Dates a good deal. Shows much interest in opposite sex.
+32. Prone to Jealousy (1) – Not Prone to Jealousy (7)
+   (1) Becomes readily jealous of people. Unreasonably hostile.
+33. Neurotic Fatigue (1) – Absence of Neurotic Fatigue (7)
+   (1) Seems to get tired and overwrought. Is irrationally irritable. Jumps when spoken to. Shows facial tics and other signs of "nervousness" (e.g., fidgeting, tremor, digestive disturbances, poor memory). Constantly complains of fatigue.
+34. Easily Upset (1) – Unshakable Poise, Tough (7)
+   (1) Easily embarrassed or put off balance in conversation. Gets confused in emergency. Blushes, shows excitability, becomes incoherent. (Not general emotionality, but momentary "nervousness.")
+   (7) Self-possessed, hard. does not lose composure, e.g., through emotional provocation.
+35. Hypochondriacal (1) – Not so (7)
+   (1) Dwells on illnesses or hurts a good deal. Is afraid is going to die when has relatively trivial illness. Fusses a good deal over bodily symptoms.
+   (7) Absence of H.
+36. Lacking Artistic Feeling (1) – Esthetically Fastidious (7)
+   (1) Not showing taste in clothes, etc. Not interested in artistic subjects. Insensitive to esthetic effects.
+   (7) Artistically sensitive in clothes, surroundings, art. Fastidious, not too easily pleased.
+
+Reply with a JSON object only, with one entry for each number from 1 to 36, in this form:
+{"1": 5, "2": "CT", ..., "36": 3}

@@ -1,0 +1,37 @@
+pair_id	tc_var	tc_table1_name	tc1961_factor_group	left_pole_1	right_pole_7
+p01	14	Silent vs Talkative	Surgency	silent	talkative
+p02	28	Secretive vs Frank	Surgency	secretive	frank
+p03	16	Cautious vs Adventurous	Surgency	cautious	adventurous
+p04	3	Submissive vs Assertive	Surgency	submissive	assertive
+p05	29	Self-contained vs Sociable	Surgency	self-contained	sociable
+p06	7	Languid, Slow vs Energetic	Surgency	languid, slow	energetic
+p07	33	Shy, Bashful vs Composed	Surgency	shy, bashful	composed
+p08	32	Depressed vs Cheerful	Surgency	depressed	cheerful
+p09	10	Spiteful vs Goodnatured	Agreeableness	spiteful	good-natured
+p10	22	Demanding vs Emotionally Mature	Agreeableness	demanding	emotionally mature
+p11	13	Self-willed vs Mild	Agreeableness	self-willed	mild
+p12	1	Obstructive vs Cooperative	Agreeableness	obstructive	cooperative
+p13	9	Suspicious vs Trustful	Agreeableness	suspicious	trustful
+p14	21	Rigid vs Adaptable	Agreeableness	rigid	adaptable
+p15	17	Hard, Stern vs Kindly	Agreeableness	hard, stern	kindly
+p16	5	Cool, Aloof vs Attentive to People	Agreeableness	cool, aloof	attentive to people
+p17	31	Attention Getting vs Self-sufficient	Agreeableness	attention-getting	self-sufficient
+p18	18	Relaxed, Indolent vs Insistently Orderly	Dependability	relaxed, indolent	insistently orderly
+p19	4	Frivolous vs Responsible	Dependability	frivolous	responsible
+p20	25	Unscrupulous vs Conscientious	Dependability	unscrupulous	conscientious
+p21	15	Quitting vs Persevering	Dependability	quitting	persevering
+p22	23	Unconventional vs Conventional	Dependability	unconventional	conventional
+p23	24	Worrying, Anxious vs Placid	Emotional Stability	worrying, anxious	placid
+p24	11	Emotional vs Calm	Emotional Stability	emotional	calm
+p25	2	Changeable vs Emotionally Stable	Emotional Stability	changeable	emotionally stable
+p26	37	Dependent vs Self-sufficient	Emotional Stability	dependent	self-sufficient
+p27	8	Boorish vs Intellectual, Cultured	Culture	boorish	intellectual, cultured
+p28	34	Practical, Logical vs Imaginative	Culture	practical, logical	imaginative
+p29	19	Clumsy, Awkward vs Polished	Culture	clumsy, awkward	polished
+p30	30	Immature vs Independent-minded	Culture	immature	independent-minded
+p31	35	Slight vs Marked Interest in Opposite Sex	Surgency	slight	marked interest in opposite sex
+p32	20	Jealous vs Not So	Agreeableness	jealous	not so
+p33	26	Neurotic vs Not So	Emotional Stability	neurotic	not so
+p34	6	Easily Upset vs Poised, Tough	Emotional Stability	easily upset	poised, tough
+p35	12	Hypochondriacal vs Not So	Emotional Stability	hypochondriacal	not so
+p36	27	Lacking Artistic Feeling vs Esthetically Fastidious	Culture	lacking artistic feeling	esthetically fastidious

@@ -1,0 +1,5 @@
+f114f92dc66a8952af6ab76cdb6588e422d291e77ad977c9e0ba59e9fe1bde7d  instrument/ipip_items.tsv
+c00c0a49005144b0cca3c6cf238712c81c76d3a11f72d4b2951ee8661bfe85db  instrument/tc1961_mean_loadings.tsv
+a07a0ac4f05d1743885927f04985f94b7f1a4f34dd4485d7cd7c260eb807125d  instrument/tc36_pairs_def.tsv
+06f31da3c6265c4b4dcd88edd097c516829f23f1d8e58c368f3efc12444cb653  lib/fa.py
+copied from: 2_rating/village_rater/vendor (tc36_pairs_def.tsv, ipip_items.tsv) and an earlier version of this analysis (the other two)
