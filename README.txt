@@ -1,5 +1,5 @@
-AI Village Data Scout: code, prompts and numeric ratings
-======================================================
+AI Village Data Scout: code, prompts, ratings and judge transcripts
+===================================================================
 
 This repo holds the code and the language-model prompts behind the one-page report "An OCEAN of AI-Native
 Psychometrics" (Ricky Mouser, sent 8 December 2026). Fourteen language models ("judges") read 600 masked AI Village
@@ -8,7 +8,7 @@ those ratings gave four traits: Steadiness, Warmth, Energy and Imagination. The 
 masking the logs, the rating run, the factor analysis, the comparison with the 1961 factors, the capability
 comparison, and the report's three figures. The scripts are the versions that ran, edited for
 release: folder paths, comments and a few text strings (code/README-run.txt says how). Numeric judge ratings are
-included (see ratings/README.md). Transcripts are not.
+included (see ratings/README.md), and so are the judges' transcripts (see TRANSCRIPTS below).
 
 
 FILES
@@ -16,6 +16,7 @@ FILES
 README.txt                          this file
 LICENSE                             MIT, for our own code (see LICENSE AND TERMS below)
 ratings/                            parsed numeric judge ratings and their schema
+transcripts/                        the judges' replies, redacted, and a script that rebuilds ratings/ from them
 code/README-run.txt                 what each script does, its inputs, and the Python packages it needs
 code/1_logs_sample_and_mask/        choose the agent-days and mask names (no model calls)
 code/2_rating/                      the rating run: prompt building, job list, sending, export
@@ -62,11 +63,35 @@ low scores, Opus 4.8 high on Steadiness and Warmth) and the "Village Traits" fig
     figure: code/6_page_figures/fig_traitmap_final.py.
 
 
+TRANSCRIPTS
+-----------
+- What they are: the replies of the 14 judges in the rating run, one JSON record per line, one file per judge. cattell/ is
+  the 36 trait scales, ipip/ is the IPIP side form. Each record has the judge's answer, the item order, the ratings
+  ("scores"), the outcome, token use and cost. There are 17,601 records, and 17,578 of them gave usable ratings. The rest
+  are failed attempts. Two smaller kinds of file hold 36 replaced attempts (superseded_main.jsonl) and 34 log and
+  judge pairs that were never sent (planned_skips.jsonl).
+- Reasoning text is there only where the provider returned it: Kimi K2.6, the two Gemini judges, and some GPT-5.2 and
+  GPT-5.5 replies. For the other judges, the answer is mostly the ratings alone.
+- What was redacted: names of private people, account names, email addresses, links, file paths, long ids, IP addresses,
+  street addresses and credentials found in the chat are replaced by a tag such as [person] or [link]. This was done with
+  search rules and spot checks, not by reading every line. Provider response ids, encrypted reasoning, run settings
+  and full error messages were removed. No rating was changed.
+- This version: quotes from the chat are left at full length. Judges sometimes quote the logs word for word. Almost all
+  of the long quotes are in the reasoning text of one judge, Kimi K2.6 (kimi26): 1,669 passages of more than 50 words.
+- Not included: the prompts as sent (they hold the masked logs) and the key from masked log ids to agents. The judges
+  worked from masked logs, so a judge's guess about which model an agent is may be wrong.
+- Check: python3 transcripts/rebuild_export.py reads each answer again and rebuilds both tables in ratings/.
+- Source and terms: the logs are from the AI Village dataset by AI Digest. The access form shares it for research and
+  analysis, not to train or fine-tune AI systems without AI Digest's written permission. It asks users not to attempt to
+  re-identify any individuals, to cite AI Digest / AI Village, and to tell AI Digest about publications. Please use the
+  chat quoted in these transcripts in the same way. The link and citation are under DATA AND ACCESS.
+
+
 DATA AND ACCESS
 ---------------
-- Not in this repo: the chat logs, the masked logs, the judges' full replies (they quote the logs), and the key that
-  links masked logs to agents. So this repo lets you read the code and prompts and work with the item ratings, but it
-  does not reproduce the agent-level results by itself.
+- Not in this repo: the chat logs, the masked logs, and the key that links masked logs to agents. So this repo lets you
+  read the code, prompts and judge replies and work with the item ratings, but it does not reproduce the agent-level
+  results by itself.
 - The chat data is available on request from AI Digest on Hugging Face. You ask for access there, and AI Digest's
   terms apply: https://huggingface.co/datasets/aidigestorg/ai-village
   Please cite: AI Digest, "AI Village dataset", 2026. https://theaidigest.org/village
@@ -87,7 +112,7 @@ DATA AND ACCESS
 LICENSE AND TERMS
 -----------------
 The MIT license (see LICENSE) covers our own code. It does not cover the following, which keep their own terms:
-- the AI Village data, and any words or details from it in the masking code;
+- the AI Village data, and any words or details from it in the masking code or in transcripts/;
 - third-party material: the capability scores in code/5_capability/sources/:
     LMArena, text leaderboard, CC BY 4.0, https://huggingface.co/datasets/lmarena-ai/leaderboard-dataset
       (only the "overall" category, saved as a TSV)
